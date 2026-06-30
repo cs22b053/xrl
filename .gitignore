@@ -1,0 +1,12 @@
+# Compiled python
+__pycache__/
+*.pyc
+
+
+# Checkpoints and models
+*.pt
+*.pth
+
+# Optionally ignore results folders if they are too large for GitHub
+# final_results*/
+# results_curriculum*/

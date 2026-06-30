@@ -1,0 +1,960 @@
+Mon Jun 29 19:33:24 2026       
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 470.161.03   Driver Version: 470.161.03   CUDA Version: 11.4     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                               |                      |               MIG M. |
+|===============================+======================+======================|
+|   0  NVIDIA A100-SXM...  On   | 00000000:47:00.0 Off |                    0 |
+| N/A   31C    P0    54W / 400W |      0MiB / 40536MiB |      0%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   1  NVIDIA A100-SXM...  On   | 00000000:B7:00.0 Off |                   On |
+| N/A   32C    P0    42W / 400W |     20MiB / 40536MiB |     N/A      Default |
+|                               |                      |              Enabled |
++-------------------------------+----------------------+----------------------+
+|   2  NVIDIA A100-SXM...  On   | 00000000:BD:00.0 Off |                   On |
+| N/A   33C    P0    45W / 400W |     24MiB / 40536MiB |     N/A      Default |
+|                               |                      |              Enabled |
++-------------------------------+----------------------+----------------------+
+
++-----------------------------------------------------------------------------+
+| MIG devices:                                                                |
++------------------+----------------------+-----------+-----------------------+
+| GPU  GI  CI  MIG |         Memory-Usage |        Vol|         Shared        |
+|      ID  ID  Dev |           BAR1-Usage | SM     Unc| CE  ENC  DEC  OFA  JPG|
+|                  |                      |        ECC|                       |
+|==================+======================+===========+=======================|
+|  No MIG devices found                                                       |
++-----------------------------------------------------------------------------+
+                                                                               
++-----------------------------------------------------------------------------+
+| Processes:                                                                  |
+|  GPU   GI   CI        PID   Type   Process name                  GPU Memory |
+|        ID   ID                                                   Usage      |
+|=============================================================================|
+|  No running processes found                                                 |
++-----------------------------------------------------------------------------+
+======================================================================
+  FOL+RL EXPERIMENT: Differentiable ILP vs Standard RL
+======================================================================
+
+  Training grid:     8×8
+  Episodes:          10000
+  Seeds:             1
+  Eval interval:     every 50 episodes
+  Eval episodes:     20
+  Output directory:  /scratch/cs22b053/xrl/results_curriculum
+
+
+======================================================================
+  SEED 42
+======================================================================
+
+Training DILP (Differentiable ILP V2)...
+  [DILP] Ep    50/10000 | Eval Reward:   -5.20 | Success:   0.0% | Time: 2.4s
+  [DILP] Ep   100/10000 | Eval Reward:   -4.93 | Success:   0.0% | Time: 4.6s
+  [DILP] Ep   150/10000 | Eval Reward:   -4.95 | Success:   0.0% | Time: 6.8s
+  [DILP] Ep   200/10000 | Eval Reward:   -4.80 | Success:   0.0% | Time: 9.1s
+  [DILP] Ep   250/10000 | Eval Reward:   -4.94 | Success:   0.0% | Time: 11.3s
+  [DILP] Ep   300/10000 | Eval Reward:   -4.80 | Success:   0.0% | Time: 13.5s
+  [DILP] Ep   350/10000 | Eval Reward:   -4.80 | Success:   0.0% | Time: 15.7s
+  [DILP] Ep   400/10000 | Eval Reward:   -4.53 | Success:   0.0% | Time: 18.0s
+  [DILP] Ep   450/10000 | Eval Reward:   -3.83 | Success:   0.0% | Time: 20.1s
+  [DILP] Ep   500/10000 | Eval Reward:   -3.86 | Success:   0.0% | Time: 22.3s
+  [DILP] Ep   550/10000 | Eval Reward:   -3.86 | Success:   0.0% | Time: 24.5s
+  [DILP] Ep   600/10000 | Eval Reward:   -3.81 | Success:   0.0% | Time: 26.7s
+  [DILP] Ep   650/10000 | Eval Reward:   -2.95 | Success:   5.0% | Time: 28.9s
+  [DILP] Ep   700/10000 | Eval Reward:   -2.86 | Success:   5.0% | Time: 31.1s
+  [DILP] Ep   750/10000 | Eval Reward:   -3.01 | Success:   5.0% | Time: 33.3s
+  [DILP] Ep   800/10000 | Eval Reward:   -2.97 | Success:   5.0% | Time: 35.5s
+  [DILP] Ep   850/10000 | Eval Reward:   -3.84 | Success:   0.0% | Time: 37.7s
+  [DILP] Ep   900/10000 | Eval Reward:   -3.78 | Success:   0.0% | Time: 39.8s
+  [DILP] Ep   950/10000 | Eval Reward:   -3.74 | Success:   0.0% | Time: 42.0s
+  [DILP] Ep  1000/10000 | Eval Reward:   -2.55 | Success:   5.0% | Time: 44.2s
+  [DILP] Ep  1050/10000 | Eval Reward:   -2.17 | Success:   5.0% | Time: 46.3s
+  [DILP] Ep  1100/10000 | Eval Reward:   -1.85 | Success:   5.0% | Time: 48.5s
+  [DILP] Ep  1150/10000 | Eval Reward:   -2.29 | Success:   0.0% | Time: 50.6s
+  [DILP] Ep  1200/10000 | Eval Reward:   -2.57 | Success:   0.0% | Time: 52.8s
+  [DILP] Ep  1250/10000 | Eval Reward:   -2.60 | Success:   0.0% | Time: 55.0s
+  [DILP] Ep  1300/10000 | Eval Reward:   -2.94 | Success:   0.0% | Time: 57.2s
+  [DILP] Ep  1350/10000 | Eval Reward:   -2.12 | Success:   5.0% | Time: 59.3s
+  [DILP] Ep  1400/10000 | Eval Reward:   -1.83 | Success:   5.0% | Time: 61.5s
+  [DILP] Ep  1450/10000 | Eval Reward:   -1.82 | Success:   5.0% | Time: 63.6s
+  [DILP] Ep  1500/10000 | Eval Reward:   -1.41 | Success:   5.0% | Time: 65.8s
+  [DILP] Ep  1550/10000 | Eval Reward:   -2.36 | Success:   5.0% | Time: 67.9s
+  [DILP] Ep  1600/10000 | Eval Reward:   -2.18 | Success:   5.0% | Time: 70.1s
+  [DILP] Ep  1650/10000 | Eval Reward:   -2.88 | Success:   0.0% | Time: 72.2s
+  [DILP] Ep  1700/10000 | Eval Reward:   -2.62 | Success:   0.0% | Time: 74.3s
+  [DILP] Ep  1750/10000 | Eval Reward:   -3.00 | Success:   0.0% | Time: 76.5s
+  [DILP] Ep  1800/10000 | Eval Reward:   -2.04 | Success:   0.0% | Time: 78.7s
+  [DILP] Ep  1850/10000 | Eval Reward:   -2.05 | Success:   0.0% | Time: 80.8s
+  [DILP] Ep  1900/10000 | Eval Reward:   -1.33 | Success:   5.0% | Time: 82.9s
+  [DILP] Ep  1950/10000 | Eval Reward:   -0.55 | Success:  10.0% | Time: 85.0s
+  [DILP] Ep  2000/10000 | Eval Reward:   -0.97 | Success:   5.0% | Time: 87.2s
+  [DILP] Ep  2050/10000 | Eval Reward:   -0.92 | Success:   5.0% | Time: 89.2s
+  [DILP] Ep  2100/10000 | Eval Reward:   -1.01 | Success:   5.0% | Time: 91.3s
+  [DILP] Ep  2150/10000 | Eval Reward:   -0.92 | Success:   5.0% | Time: 93.4s
+  [DILP] Ep  2200/10000 | Eval Reward:   -0.82 | Success:   5.0% | Time: 95.6s
+  [DILP] Ep  2250/10000 | Eval Reward:   -0.73 | Success:   5.0% | Time: 97.6s
+  [DILP] Ep  2300/10000 | Eval Reward:   -0.62 | Success:   5.0% | Time: 99.7s
+  [DILP] Ep  2350/10000 | Eval Reward:   -0.83 | Success:   5.0% | Time: 101.7s
+  [DILP] Ep  2400/10000 | Eval Reward:   -0.10 | Success:  10.0% | Time: 103.8s
+  [DILP] Ep  2450/10000 | Eval Reward:   -0.47 | Success:  10.0% | Time: 105.8s
+  [DILP] Ep  2500/10000 | Eval Reward:   -1.17 | Success:   5.0% | Time: 107.9s
+  [DILP] Ep  2550/10000 | Eval Reward:   -2.42 | Success:   0.0% | Time: 109.9s
+  [DILP] Ep  2600/10000 | Eval Reward:   -2.11 | Success:   0.0% | Time: 112.0s
+  [DILP] Ep  2650/10000 | Eval Reward:   -0.24 | Success:  10.0% | Time: 113.9s
+  [DILP] Ep  2700/10000 | Eval Reward:   -0.88 | Success:   5.0% | Time: 115.9s
+  [DILP] Ep  2750/10000 | Eval Reward:   -1.29 | Success:   0.0% | Time: 117.8s
+  [DILP] Ep  2800/10000 | Eval Reward:   -0.34 | Success:  10.0% | Time: 119.9s
+  [DILP] Ep  2850/10000 | Eval Reward:    0.33 | Success:  15.0% | Time: 121.8s
+  [DILP] Ep  2900/10000 | Eval Reward:   -1.07 | Success:   5.0% | Time: 123.8s
+  [DILP] Ep  2950/10000 | Eval Reward:   -0.97 | Success:  10.0% | Time: 125.7s
+  [DILP] Ep  3000/10000 | Eval Reward:   -1.37 | Success:   5.0% | Time: 127.7s
+  [DILP] Ep  3050/10000 | Eval Reward:   -0.61 | Success:  10.0% | Time: 129.6s
+  [DILP] Ep  3100/10000 | Eval Reward:    0.09 | Success:  15.0% | Time: 131.5s
+  [DILP] Ep  3150/10000 | Eval Reward:    1.19 | Success:  20.0% | Time: 133.4s
+  [DILP] Ep  3200/10000 | Eval Reward:    2.74 | Success:  30.0% | Time: 135.3s
+  [DILP] Ep  3250/10000 | Eval Reward:    1.35 | Success:  20.0% | Time: 137.2s
+  [DILP] Ep  3300/10000 | Eval Reward:    1.42 | Success:  20.0% | Time: 139.0s
+  [DILP] Ep  3350/10000 | Eval Reward:    1.41 | Success:  20.0% | Time: 140.9s
+  [DILP] Ep  3400/10000 | Eval Reward:    1.40 | Success:  20.0% | Time: 142.8s
+  [DILP] Ep  3450/10000 | Eval Reward:    2.35 | Success:  30.0% | Time: 144.6s
+  [DILP] Ep  3500/10000 | Eval Reward:    2.40 | Success:  30.0% | Time: 146.4s
+  [DILP] Ep  3550/10000 | Eval Reward:    1.44 | Success:  25.0% | Time: 148.3s
+  [DILP] Ep  3600/10000 | Eval Reward:    0.97 | Success:  20.0% | Time: 150.0s
+  [DILP] Ep  3650/10000 | Eval Reward:    3.01 | Success:  35.0% | Time: 151.6s
+  [DILP] Ep  3700/10000 | Eval Reward:    1.03 | Success:  20.0% | Time: 153.5s
+  [DILP] Ep  3750/10000 | Eval Reward:    1.55 | Success:  25.0% | Time: 155.3s
+  [DILP] Ep  3800/10000 | Eval Reward:    4.65 | Success:  45.0% | Time: 156.9s
+  [DILP] Ep  3850/10000 | Eval Reward:    6.90 | Success:  60.0% | Time: 158.6s
+  [DILP] Ep  3900/10000 | Eval Reward:    5.46 | Success:  50.0% | Time: 160.3s
+  [DILP] Ep  3950/10000 | Eval Reward:    6.27 | Success:  55.0% | Time: 162.0s
+  [DILP] Ep  4000/10000 | Eval Reward:    5.85 | Success:  55.0% | Time: 163.6s
+  [DILP] Ep  4050/10000 | Eval Reward:    4.95 | Success:  50.0% | Time: 165.2s
+  [DILP] Ep  4100/10000 | Eval Reward:    5.63 | Success:  55.0% | Time: 166.6s
+  [DILP] Ep  4150/10000 | Eval Reward:    4.95 | Success:  50.0% | Time: 168.2s
+  [DILP] Ep  4200/10000 | Eval Reward:    2.75 | Success:  35.0% | Time: 169.8s
+  [DILP] Ep  4250/10000 | Eval Reward:    2.75 | Success:  35.0% | Time: 171.3s
+  [DILP] Ep  4300/10000 | Eval Reward:    6.89 | Success:  65.0% | Time: 172.9s
+  [DILP] Ep  4350/10000 | Eval Reward:    7.03 | Success:  65.0% | Time: 174.4s
+  [DILP] Ep  4400/10000 | Eval Reward:    8.05 | Success:  70.0% | Time: 175.9s
+  [DILP] Ep  4450/10000 | Eval Reward:   10.60 | Success:  90.0% | Time: 177.3s
+  [DILP] Ep  4500/10000 | Eval Reward:    9.00 | Success:  80.0% | Time: 178.6s
+  [DILP] Ep  4550/10000 | Eval Reward:    8.41 | Success:  75.0% | Time: 179.9s
+  [DILP] Ep  4600/10000 | Eval Reward:    8.99 | Success:  80.0% | Time: 181.4s
+  [DILP] Ep  4650/10000 | Eval Reward:    9.69 | Success:  85.0% | Time: 182.7s
+  [DILP] Ep  4700/10000 | Eval Reward:    9.72 | Success:  85.0% | Time: 184.0s
+  [DILP] Ep  4750/10000 | Eval Reward:    9.72 | Success:  85.0% | Time: 185.3s
+  [DILP] Ep  4800/10000 | Eval Reward:    9.74 | Success:  85.0% | Time: 186.6s
+  [DILP] Ep  4850/10000 | Eval Reward:    9.72 | Success:  85.0% | Time: 187.9s
+  [DILP] Ep  4900/10000 | Eval Reward:    9.74 | Success:  85.0% | Time: 189.1s
+  [DILP] Ep  4950/10000 | Eval Reward:    9.74 | Success:  85.0% | Time: 190.4s
+  [DILP] Ep  5000/10000 | Eval Reward:    9.72 | Success:  85.0% | Time: 191.6s
+  [DILP] Ep  5050/10000 | Eval Reward:    9.71 | Success:  85.0% | Time: 192.9s
+  [DILP] Ep  5100/10000 | Eval Reward:    9.71 | Success:  85.0% | Time: 194.0s
+  [DILP] Ep  5150/10000 | Eval Reward:    8.06 | Success:  75.0% | Time: 195.3s
+  [DILP] Ep  5200/10000 | Eval Reward:    7.35 | Success:  70.0% | Time: 196.6s
+  [DILP] Ep  5250/10000 | Eval Reward:    8.06 | Success:  75.0% | Time: 197.8s
+  [DILP] Ep  5300/10000 | Eval Reward:    8.77 | Success:  80.0% | Time: 199.1s
+  [DILP] Ep  5350/10000 | Eval Reward:    8.77 | Success:  80.0% | Time: 200.2s
+  [DILP] Ep  5400/10000 | Eval Reward:    7.98 | Success:  75.0% | Time: 201.4s
+  [DILP] Ep  5450/10000 | Eval Reward:    7.97 | Success:  75.0% | Time: 202.6s
+  [DILP] Ep  5500/10000 | Eval Reward:    8.70 | Success:  80.0% | Time: 203.9s
+  [DILP] Ep  5550/10000 | Eval Reward:    9.72 | Success:  85.0% | Time: 205.1s
+  [DILP] Ep  5600/10000 | Eval Reward:    9.72 | Success:  85.0% | Time: 206.2s
+  [DILP] Ep  5650/10000 | Eval Reward:    9.72 | Success:  85.0% | Time: 207.5s
+  [DILP] Ep  5700/10000 | Eval Reward:    7.93 | Success:  75.0% | Time: 208.7s
+  [DILP] Ep  5750/10000 | Eval Reward:    8.72 | Success:  80.0% | Time: 209.8s
+  [DILP] Ep  5800/10000 | Eval Reward:    8.71 | Success:  80.0% | Time: 210.8s
+  [DILP] Ep  5850/10000 | Eval Reward:    8.74 | Success:  80.0% | Time: 212.0s
+  [DILP] Ep  5900/10000 | Eval Reward:    8.75 | Success:  80.0% | Time: 213.1s
+  [DILP] Ep  5950/10000 | Eval Reward:    9.73 | Success:  85.0% | Time: 214.2s
+  [DILP] Ep  6000/10000 | Eval Reward:    8.75 | Success:  80.0% | Time: 215.4s
+  [DILP] Ep  6050/10000 | Eval Reward:    8.77 | Success:  80.0% | Time: 216.7s
+  [DILP] Ep  6100/10000 | Eval Reward:    8.77 | Success:  80.0% | Time: 217.8s
+  [DILP] Ep  6150/10000 | Eval Reward:    7.35 | Success:  70.0% | Time: 218.9s
+  [DILP] Ep  6200/10000 | Eval Reward:    8.06 | Success:  75.0% | Time: 220.1s
+  [DILP] Ep  6250/10000 | Eval Reward:    8.77 | Success:  80.0% | Time: 221.2s
+  [DILP] Ep  6300/10000 | Eval Reward:    8.74 | Success:  80.0% | Time: 222.4s
+  [DILP] Ep  6350/10000 | Eval Reward:    8.02 | Success:  75.0% | Time: 223.5s
+  [DILP] Ep  6400/10000 | Eval Reward:    9.73 | Success:  85.0% | Time: 224.6s
+  [DILP] Ep  6450/10000 | Eval Reward:    9.73 | Success:  85.0% | Time: 225.7s
+  [DILP] Ep  6500/10000 | Eval Reward:    9.73 | Success:  85.0% | Time: 226.7s
+  [DILP] Ep  6550/10000 | Eval Reward:    8.75 | Success:  80.0% | Time: 227.9s
+  [DILP] Ep  6600/10000 | Eval Reward:    7.10 | Success:  70.0% | Time: 229.0s
+  [DILP] Ep  6650/10000 | Eval Reward:    7.11 | Success:  70.0% | Time: 230.1s
+  [DILP] Ep  6700/10000 | Eval Reward:    7.12 | Success:  70.0% | Time: 231.1s
+  [DILP] Ep  6750/10000 | Eval Reward:    7.82 | Success:  75.0% | Time: 232.2s
+  [DILP] Ep  6800/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 233.2s
+  [DILP] Ep  6850/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 234.2s
+  [DILP] Ep  6900/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 235.3s
+  [DILP] Ep  6950/10000 | Eval Reward:    9.77 | Success:  85.0% | Time: 236.3s
+  [DILP] Ep  7000/10000 | Eval Reward:    9.77 | Success:  85.0% | Time: 237.3s
+  [DILP] Ep  7050/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 238.5s
+  [DILP] Ep  7100/10000 | Eval Reward:    9.06 | Success:  80.0% | Time: 239.6s
+  [DILP] Ep  7150/10000 | Eval Reward:    9.06 | Success:  80.0% | Time: 240.7s
+  [DILP] Ep  7200/10000 | Eval Reward:   10.01 | Success:  85.0% | Time: 241.8s
+  [DILP] Ep  7250/10000 | Eval Reward:   11.67 | Success:  95.0% | Time: 242.8s
+  [DILP] Ep  7300/10000 | Eval Reward:   11.67 | Success:  95.0% | Time: 243.8s
+  [DILP] Ep  7350/10000 | Eval Reward:   11.69 | Success:  95.0% | Time: 244.7s
+  [DILP] Ep  7400/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 245.7s
+  [DILP] Ep  7450/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 246.7s
+  [DILP] Ep  7500/10000 | Eval Reward:   10.01 | Success:  85.0% | Time: 247.8s
+  [DILP] Ep  7550/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 248.8s
+  [DILP] Ep  7600/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 249.8s
+  [DILP] Ep  7650/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 250.8s
+  [DILP] Ep  7700/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 251.8s
+  [DILP] Ep  7750/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 252.9s
+  [DILP] Ep  7800/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 253.9s
+  [DILP] Ep  7850/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 254.9s
+  [DILP] Ep  7900/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 255.8s
+  [DILP] Ep  7950/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 256.8s
+  [DILP] Ep  8000/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 257.8s
+  [DILP] Ep  8050/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 258.9s
+  [DILP] Ep  8100/10000 | Eval Reward:    9.07 | Success:  80.0% | Time: 260.0s
+  [DILP] Ep  8150/10000 | Eval Reward:    9.07 | Success:  80.0% | Time: 261.0s
+  [DILP] Ep  8200/10000 | Eval Reward:    9.07 | Success:  80.0% | Time: 261.9s
+  [DILP] Ep  8250/10000 | Eval Reward:    9.07 | Success:  80.0% | Time: 263.0s
+  [DILP] Ep  8300/10000 | Eval Reward:    9.07 | Success:  80.0% | Time: 264.1s
+  [DILP] Ep  8350/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 265.0s
+  [DILP] Ep  8400/10000 | Eval Reward:    9.07 | Success:  80.0% | Time: 266.1s
+  [DILP] Ep  8450/10000 | Eval Reward:    9.07 | Success:  80.0% | Time: 267.1s
+  [DILP] Ep  8500/10000 | Eval Reward:    9.06 | Success:  80.0% | Time: 268.1s
+  [DILP] Ep  8550/10000 | Eval Reward:    9.06 | Success:  80.0% | Time: 269.1s
+  [DILP] Ep  8600/10000 | Eval Reward:   10.01 | Success:  85.0% | Time: 270.2s
+  [DILP] Ep  8650/10000 | Eval Reward:   10.01 | Success:  85.0% | Time: 271.2s
+  [DILP] Ep  8700/10000 | Eval Reward:   10.01 | Success:  85.0% | Time: 272.1s
+  [DILP] Ep  8750/10000 | Eval Reward:   10.01 | Success:  85.0% | Time: 273.2s
+  [DILP] Ep  8800/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 274.3s
+  [DILP] Ep  8850/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 275.3s
+  [DILP] Ep  8900/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 276.2s
+  [DILP] Ep  8950/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 277.1s
+  [DILP] Ep  9000/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 278.2s
+  [DILP] Ep  9050/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 279.1s
+  [DILP] Ep  9100/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 280.2s
+  [DILP] Ep  9150/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 281.3s
+  [DILP] Ep  9200/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 282.2s
+  [DILP] Ep  9250/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 283.2s
+  [DILP] Ep  9300/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 284.3s
+  [DILP] Ep  9350/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 285.2s
+  [DILP] Ep  9400/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 286.4s
+  [DILP] Ep  9450/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 287.3s
+  [DILP] Ep  9500/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 288.3s
+  [DILP] Ep  9550/10000 | Eval Reward:   10.01 | Success:  85.0% | Time: 289.2s
+  [DILP] Ep  9600/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 290.3s
+  [DILP] Ep  9650/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 291.2s
+  [DILP] Ep  9700/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 292.2s
+  [DILP] Ep  9750/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 293.3s
+  [DILP] Ep  9800/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 294.4s
+  [DILP] Ep  9850/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 295.3s
+  [DILP] Ep  9900/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 296.3s
+  [DILP] Ep  9950/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 297.3s
+  [DILP] Ep 10000/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 298.3s
+  [DILP] Training complete in 298.3s
+
+Training MLP-PG (MLP + REINFORCE)...
+  [MLP-PG] Ep    50/10000 | Eval Reward:   -6.36 | Success:   0.0% | Time: 2.0s
+  [MLP-PG] Ep   100/10000 | Eval Reward:   -4.41 | Success:   0.0% | Time: 4.0s
+  [MLP-PG] Ep   150/10000 | Eval Reward:   -6.32 | Success:   0.0% | Time: 6.0s
+  [MLP-PG] Ep   200/10000 | Eval Reward:   -6.10 | Success:   0.0% | Time: 8.1s
+  [MLP-PG] Ep   250/10000 | Eval Reward:   -3.64 | Success:   0.0% | Time: 10.1s
+  [MLP-PG] Ep   300/10000 | Eval Reward:   -4.32 | Success:   0.0% | Time: 12.1s
+  [MLP-PG] Ep   350/10000 | Eval Reward:   -3.96 | Success:   0.0% | Time: 14.1s
+  [MLP-PG] Ep   400/10000 | Eval Reward:   -3.93 | Success:   0.0% | Time: 16.1s
+  [MLP-PG] Ep   450/10000 | Eval Reward:   -2.65 | Success:   0.0% | Time: 18.0s
+  [MLP-PG] Ep   500/10000 | Eval Reward:   -1.24 | Success:   5.0% | Time: 20.0s
+  [MLP-PG] Ep   550/10000 | Eval Reward:   -1.96 | Success:   5.0% | Time: 21.9s
+  [MLP-PG] Ep   600/10000 | Eval Reward:   -3.20 | Success:   0.0% | Time: 23.9s
+  [MLP-PG] Ep   650/10000 | Eval Reward:   -2.70 | Success:   0.0% | Time: 25.9s
+  [MLP-PG] Ep   700/10000 | Eval Reward:   -1.12 | Success:   5.0% | Time: 27.8s
+  [MLP-PG] Ep   750/10000 | Eval Reward:   -0.91 | Success:   5.0% | Time: 29.7s
+  [MLP-PG] Ep   800/10000 | Eval Reward:   -1.38 | Success:   5.0% | Time: 31.6s
+  [MLP-PG] Ep   850/10000 | Eval Reward:   -1.43 | Success:   5.0% | Time: 33.6s
+  [MLP-PG] Ep   900/10000 | Eval Reward:   -0.03 | Success:  10.0% | Time: 35.5s
+  [MLP-PG] Ep   950/10000 | Eval Reward:   -1.18 | Success:   5.0% | Time: 37.3s
+  [MLP-PG] Ep  1000/10000 | Eval Reward:   -0.38 | Success:  10.0% | Time: 39.2s
+  [MLP-PG] Ep  1050/10000 | Eval Reward:   -0.26 | Success:  10.0% | Time: 41.1s
+  [MLP-PG] Ep  1100/10000 | Eval Reward:   -0.34 | Success:   5.0% | Time: 43.0s
+  [MLP-PG] Ep  1150/10000 | Eval Reward:    0.73 | Success:  10.0% | Time: 44.9s
+  [MLP-PG] Ep  1200/10000 | Eval Reward:    0.71 | Success:  10.0% | Time: 46.7s
+  [MLP-PG] Ep  1250/10000 | Eval Reward:    0.56 | Success:  10.0% | Time: 48.7s
+  [MLP-PG] Ep  1300/10000 | Eval Reward:    0.07 | Success:  10.0% | Time: 50.6s
+  [MLP-PG] Ep  1350/10000 | Eval Reward:    0.57 | Success:  10.0% | Time: 52.4s
+  [MLP-PG] Ep  1400/10000 | Eval Reward:    0.24 | Success:   5.0% | Time: 54.3s
+  [MLP-PG] Ep  1450/10000 | Eval Reward:    0.87 | Success:  10.0% | Time: 56.2s
+  [MLP-PG] Ep  1500/10000 | Eval Reward:   -0.15 | Success:   5.0% | Time: 58.2s
+  [MLP-PG] Ep  1550/10000 | Eval Reward:    0.35 | Success:   5.0% | Time: 60.1s
+  [MLP-PG] Ep  1600/10000 | Eval Reward:   -0.39 | Success:   5.0% | Time: 62.0s
+  [MLP-PG] Ep  1650/10000 | Eval Reward:    0.47 | Success:   5.0% | Time: 63.9s
+  [MLP-PG] Ep  1700/10000 | Eval Reward:    0.57 | Success:   5.0% | Time: 65.8s
+  [MLP-PG] Ep  1750/10000 | Eval Reward:    0.47 | Success:   5.0% | Time: 67.7s
+  [MLP-PG] Ep  1800/10000 | Eval Reward:   -1.51 | Success:   0.0% | Time: 69.6s
+  [MLP-PG] Ep  1850/10000 | Eval Reward:    0.49 | Success:  10.0% | Time: 71.6s
+  [MLP-PG] Ep  1900/10000 | Eval Reward:    0.65 | Success:  10.0% | Time: 73.5s
+  [MLP-PG] Ep  1950/10000 | Eval Reward:   -0.16 | Success:   5.0% | Time: 75.4s
+  [MLP-PG] Ep  2000/10000 | Eval Reward:    0.27 | Success:  10.0% | Time: 77.3s
+  [MLP-PG] Ep  2050/10000 | Eval Reward:    0.30 | Success:   5.0% | Time: 79.2s
+  [MLP-PG] Ep  2100/10000 | Eval Reward:    0.26 | Success:   5.0% | Time: 81.1s
+  [MLP-PG] Ep  2150/10000 | Eval Reward:    0.27 | Success:   5.0% | Time: 83.0s
+  [MLP-PG] Ep  2200/10000 | Eval Reward:    0.75 | Success:  10.0% | Time: 84.9s
+  [MLP-PG] Ep  2250/10000 | Eval Reward:    1.81 | Success:  15.0% | Time: 86.8s
+  [MLP-PG] Ep  2300/10000 | Eval Reward:    0.84 | Success:  10.0% | Time: 88.6s
+  [MLP-PG] Ep  2350/10000 | Eval Reward:    0.22 | Success:   5.0% | Time: 90.5s
+  [MLP-PG] Ep  2400/10000 | Eval Reward:    0.69 | Success:   5.0% | Time: 92.3s
+  [MLP-PG] Ep  2450/10000 | Eval Reward:    1.72 | Success:  15.0% | Time: 94.0s
+  [MLP-PG] Ep  2500/10000 | Eval Reward:    0.78 | Success:  15.0% | Time: 95.8s
+  [MLP-PG] Ep  2550/10000 | Eval Reward:   -0.85 | Success:   5.0% | Time: 97.6s
+  [MLP-PG] Ep  2600/10000 | Eval Reward:    0.03 | Success:  10.0% | Time: 99.5s
+  [MLP-PG] Ep  2650/10000 | Eval Reward:    0.24 | Success:  10.0% | Time: 101.3s
+  [MLP-PG] Ep  2700/10000 | Eval Reward:   -0.39 | Success:   5.0% | Time: 103.1s
+  [MLP-PG] Ep  2750/10000 | Eval Reward:    2.19 | Success:  25.0% | Time: 104.9s
+  [MLP-PG] Ep  2800/10000 | Eval Reward:    3.42 | Success:  30.0% | Time: 106.8s
+  [MLP-PG] Ep  2850/10000 | Eval Reward:    1.84 | Success:  20.0% | Time: 108.6s
+  [MLP-PG] Ep  2900/10000 | Eval Reward:    1.85 | Success:  25.0% | Time: 110.2s
+  [MLP-PG] Ep  2950/10000 | Eval Reward:    5.30 | Success:  45.0% | Time: 111.9s
+  [MLP-PG] Ep  3000/10000 | Eval Reward:    2.72 | Success:  25.0% | Time: 113.5s
+  [MLP-PG] Ep  3050/10000 | Eval Reward:    2.40 | Success:  20.0% | Time: 115.2s
+  [MLP-PG] Ep  3100/10000 | Eval Reward:    4.92 | Success:  40.0% | Time: 116.9s
+  [MLP-PG] Ep  3150/10000 | Eval Reward:    2.38 | Success:  25.0% | Time: 118.6s
+  [MLP-PG] Ep  3200/10000 | Eval Reward:    2.26 | Success:  20.0% | Time: 120.3s
+  [MLP-PG] Ep  3250/10000 | Eval Reward:    6.09 | Success:  50.0% | Time: 122.0s
+  [MLP-PG] Ep  3300/10000 | Eval Reward:    6.60 | Success:  55.0% | Time: 123.7s
+  [MLP-PG] Ep  3350/10000 | Eval Reward:    1.74 | Success:  20.0% | Time: 125.3s
+  [MLP-PG] Ep  3400/10000 | Eval Reward:    2.94 | Success:  25.0% | Time: 127.1s
+  [MLP-PG] Ep  3450/10000 | Eval Reward:    4.88 | Success:  40.0% | Time: 128.7s
+  [MLP-PG] Ep  3500/10000 | Eval Reward:    6.24 | Success:  50.0% | Time: 130.4s
+  [MLP-PG] Ep  3550/10000 | Eval Reward:    4.24 | Success:  40.0% | Time: 132.0s
+  [MLP-PG] Ep  3600/10000 | Eval Reward:    6.09 | Success:  50.0% | Time: 133.7s
+  [MLP-PG] Ep  3650/10000 | Eval Reward:    6.79 | Success:  55.0% | Time: 135.4s
+  [MLP-PG] Ep  3700/10000 | Eval Reward:    6.67 | Success:  55.0% | Time: 136.8s
+  [MLP-PG] Ep  3750/10000 | Eval Reward:    7.02 | Success:  55.0% | Time: 138.4s
+  [MLP-PG] Ep  3800/10000 | Eval Reward:    6.76 | Success:  55.0% | Time: 139.9s
+  [MLP-PG] Ep  3850/10000 | Eval Reward:    9.79 | Success:  80.0% | Time: 141.4s
+  [MLP-PG] Ep  3900/10000 | Eval Reward:    6.78 | Success:  55.0% | Time: 142.7s
+  [MLP-PG] Ep  3950/10000 | Eval Reward:    4.99 | Success:  40.0% | Time: 144.3s
+  [MLP-PG] Ep  4000/10000 | Eval Reward:    5.86 | Success:  50.0% | Time: 145.9s
+  [MLP-PG] Ep  4050/10000 | Eval Reward:    9.23 | Success:  75.0% | Time: 147.3s
+  [MLP-PG] Ep  4100/10000 | Eval Reward:    5.65 | Success:  45.0% | Time: 148.8s
+  [MLP-PG] Ep  4150/10000 | Eval Reward:   10.43 | Success:  85.0% | Time: 150.0s
+  [MLP-PG] Ep  4200/10000 | Eval Reward:    7.92 | Success:  65.0% | Time: 151.3s
+  [MLP-PG] Ep  4250/10000 | Eval Reward:   11.68 | Success:  95.0% | Time: 152.6s
+  [MLP-PG] Ep  4300/10000 | Eval Reward:    4.21 | Success:  35.0% | Time: 154.1s
+  [MLP-PG] Ep  4350/10000 | Eval Reward:    7.90 | Success:  65.0% | Time: 155.4s
+  [MLP-PG] Ep  4400/10000 | Eval Reward:    9.14 | Success:  75.0% | Time: 156.8s
+  [MLP-PG] Ep  4450/10000 | Eval Reward:    9.62 | Success:  80.0% | Time: 158.0s
+  [MLP-PG] Ep  4500/10000 | Eval Reward:   11.02 | Success:  90.0% | Time: 159.2s
+  [MLP-PG] Ep  4550/10000 | Eval Reward:    6.59 | Success:  55.0% | Time: 160.4s
+  [MLP-PG] Ep  4600/10000 | Eval Reward:    5.32 | Success:  45.0% | Time: 161.8s
+  [MLP-PG] Ep  4650/10000 | Eval Reward:    9.04 | Success:  75.0% | Time: 163.1s
+  [MLP-PG] Ep  4700/10000 | Eval Reward:    5.00 | Success:  40.0% | Time: 164.4s
+  [MLP-PG] Ep  4750/10000 | Eval Reward:    6.82 | Success:  55.0% | Time: 165.8s
+  [MLP-PG] Ep  4800/10000 | Eval Reward:    9.89 | Success:  80.0% | Time: 166.9s
+  [MLP-PG] Ep  4850/10000 | Eval Reward:    8.63 | Success:  70.0% | Time: 168.2s
+  [MLP-PG] Ep  4900/10000 | Eval Reward:    8.63 | Success:  70.0% | Time: 169.4s
+  [MLP-PG] Ep  4950/10000 | Eval Reward:    8.60 | Success:  70.0% | Time: 170.7s
+  [MLP-PG] Ep  5000/10000 | Eval Reward:   10.88 | Success:  90.0% | Time: 171.8s
+  [MLP-PG] Ep  5050/10000 | Eval Reward:   11.61 | Success:  95.0% | Time: 172.9s
+  [MLP-PG] Ep  5100/10000 | Eval Reward:    9.61 | Success:  75.0% | Time: 174.0s
+  [MLP-PG] Ep  5150/10000 | Eval Reward:   10.45 | Success:  85.0% | Time: 175.0s
+  [MLP-PG] Ep  5200/10000 | Eval Reward:    8.82 | Success:  75.0% | Time: 176.2s
+  [MLP-PG] Ep  5250/10000 | Eval Reward:    6.63 | Success:  55.0% | Time: 177.5s
+  [MLP-PG] Ep  5300/10000 | Eval Reward:   10.45 | Success:  85.0% | Time: 178.7s
+  [MLP-PG] Ep  5350/10000 | Eval Reward:   10.37 | Success:  85.0% | Time: 179.7s
+  [MLP-PG] Ep  5400/10000 | Eval Reward:   10.37 | Success:  85.0% | Time: 180.8s
+  [MLP-PG] Ep  5450/10000 | Eval Reward:    9.23 | Success:  75.0% | Time: 182.1s
+  [MLP-PG] Ep  5500/10000 | Eval Reward:    9.83 | Success:  80.0% | Time: 183.2s
+  [MLP-PG] Ep  5550/10000 | Eval Reward:    9.75 | Success:  85.0% | Time: 184.2s
+  [MLP-PG] Ep  5600/10000 | Eval Reward:    7.66 | Success:  65.0% | Time: 185.3s
+  [MLP-PG] Ep  5650/10000 | Eval Reward:    7.61 | Success:  65.0% | Time: 186.3s
+  [MLP-PG] Ep  5700/10000 | Eval Reward:    4.71 | Success:  40.0% | Time: 187.6s
+  [MLP-PG] Ep  5750/10000 | Eval Reward:    3.61 | Success:  35.0% | Time: 188.7s
+  [MLP-PG] Ep  5800/10000 | Eval Reward:    5.22 | Success:  45.0% | Time: 189.9s
+  [MLP-PG] Ep  5850/10000 | Eval Reward:    4.97 | Success:  45.0% | Time: 191.2s
+  [MLP-PG] Ep  5900/10000 | Eval Reward:    2.98 | Success:  30.0% | Time: 192.4s
+  [MLP-PG] Ep  5950/10000 | Eval Reward:    7.68 | Success:  65.0% | Time: 193.4s
+  [MLP-PG] Ep  6000/10000 | Eval Reward:    6.53 | Success:  55.0% | Time: 194.6s
+  [MLP-PG] Ep  6050/10000 | Eval Reward:    6.48 | Success:  55.0% | Time: 195.9s
+  [MLP-PG] Ep  6100/10000 | Eval Reward:    8.25 | Success:  70.0% | Time: 197.1s
+  [MLP-PG] Ep  6150/10000 | Eval Reward:    7.11 | Success:  60.0% | Time: 198.2s
+  [MLP-PG] Ep  6200/10000 | Eval Reward:    5.84 | Success:  50.0% | Time: 199.4s
+  [MLP-PG] Ep  6250/10000 | Eval Reward:    6.41 | Success:  55.0% | Time: 200.7s
+  [MLP-PG] Ep  6300/10000 | Eval Reward:    7.10 | Success:  60.0% | Time: 201.8s
+  [MLP-PG] Ep  6350/10000 | Eval Reward:    7.10 | Success:  60.0% | Time: 202.9s
+  [MLP-PG] Ep  6400/10000 | Eval Reward:    6.47 | Success:  55.0% | Time: 204.0s
+  [MLP-PG] Ep  6450/10000 | Eval Reward:    7.01 | Success:  60.0% | Time: 205.1s
+  [MLP-PG] Ep  6500/10000 | Eval Reward:    5.82 | Success:  50.0% | Time: 206.4s
+  [MLP-PG] Ep  6550/10000 | Eval Reward:    5.63 | Success:  50.0% | Time: 207.6s
+  [MLP-PG] Ep  6600/10000 | Eval Reward:    8.79 | Success:  75.0% | Time: 208.6s
+  [MLP-PG] Ep  6650/10000 | Eval Reward:    8.24 | Success:  70.0% | Time: 209.7s
+  [MLP-PG] Ep  6700/10000 | Eval Reward:    4.21 | Success:  40.0% | Time: 210.9s
+  [MLP-PG] Ep  6750/10000 | Eval Reward:    4.24 | Success:  40.0% | Time: 212.1s
+  [MLP-PG] Ep  6800/10000 | Eval Reward:    4.23 | Success:  35.0% | Time: 213.4s
+  [MLP-PG] Ep  6850/10000 | Eval Reward:    6.07 | Success:  55.0% | Time: 214.6s
+  [MLP-PG] Ep  6900/10000 | Eval Reward:    4.86 | Success:  45.0% | Time: 215.9s
+  [MLP-PG] Ep  6950/10000 | Eval Reward:    6.01 | Success:  55.0% | Time: 217.1s
+  [MLP-PG] Ep  7000/10000 | Eval Reward:    6.07 | Success:  55.0% | Time: 218.3s
+  [MLP-PG] Ep  7050/10000 | Eval Reward:    6.88 | Success:  60.0% | Time: 219.4s
+  [MLP-PG] Ep  7100/10000 | Eval Reward:    7.74 | Success:  65.0% | Time: 220.5s
+  [MLP-PG] Ep  7150/10000 | Eval Reward:    3.70 | Success:  35.0% | Time: 221.8s
+  [MLP-PG] Ep  7200/10000 | Eval Reward:    6.17 | Success:  55.0% | Time: 223.4s
+  [MLP-PG] Ep  7250/10000 | Eval Reward:    5.78 | Success:  50.0% | Time: 224.6s
+  [MLP-PG] Ep  7300/10000 | Eval Reward:    6.86 | Success:  60.0% | Time: 225.9s
+  [MLP-PG] Ep  7350/10000 | Eval Reward:    1.18 | Success:  20.0% | Time: 227.1s
+  [MLP-PG] Ep  7400/10000 | Eval Reward:    3.76 | Success:  35.0% | Time: 228.4s
+  [MLP-PG] Ep  7450/10000 | Eval Reward:    6.10 | Success:  50.0% | Time: 229.6s
+  [MLP-PG] Ep  7500/10000 | Eval Reward:    3.76 | Success:  35.0% | Time: 230.8s
+  [MLP-PG] Ep  7550/10000 | Eval Reward:    4.55 | Success:  40.0% | Time: 232.1s
+  [MLP-PG] Ep  7600/10000 | Eval Reward:    5.81 | Success:  50.0% | Time: 233.3s
+  [MLP-PG] Ep  7650/10000 | Eval Reward:    2.68 | Success:  25.0% | Time: 234.5s
+  [MLP-PG] Ep  7700/10000 | Eval Reward:    3.84 | Success:  35.0% | Time: 235.8s
+  [MLP-PG] Ep  7750/10000 | Eval Reward:    2.01 | Success:  20.0% | Time: 237.0s
+  [MLP-PG] Ep  7800/10000 | Eval Reward:    6.73 | Success:  60.0% | Time: 238.2s
+  [MLP-PG] Ep  7850/10000 | Eval Reward:    6.25 | Success:  55.0% | Time: 239.4s
+  [MLP-PG] Ep  7900/10000 | Eval Reward:    5.14 | Success:  45.0% | Time: 240.7s
+  [MLP-PG] Ep  7950/10000 | Eval Reward:    5.74 | Success:  50.0% | Time: 241.8s
+  [MLP-PG] Ep  8000/10000 | Eval Reward:    5.67 | Success:  50.0% | Time: 243.0s
+  [MLP-PG] Ep  8050/10000 | Eval Reward:    1.76 | Success:  25.0% | Time: 244.3s
+  [MLP-PG] Ep  8100/10000 | Eval Reward:    8.00 | Success:  70.0% | Time: 245.4s
+  [MLP-PG] Ep  8150/10000 | Eval Reward:    5.48 | Success:  50.0% | Time: 246.7s
+  [MLP-PG] Ep  8200/10000 | Eval Reward:    7.20 | Success:  65.0% | Time: 247.8s
+  [MLP-PG] Ep  8250/10000 | Eval Reward:    9.55 | Success:  80.0% | Time: 248.9s
+  [MLP-PG] Ep  8300/10000 | Eval Reward:    6.37 | Success:  60.0% | Time: 250.1s
+  [MLP-PG] Ep  8350/10000 | Eval Reward:    3.28 | Success:  35.0% | Time: 251.3s
+  [MLP-PG] Ep  8400/10000 | Eval Reward:    3.71 | Success:  40.0% | Time: 252.5s
+  [MLP-PG] Ep  8450/10000 | Eval Reward:    5.93 | Success:  55.0% | Time: 253.7s
+  [MLP-PG] Ep  8500/10000 | Eval Reward:    6.28 | Success:  55.0% | Time: 254.9s
+  [MLP-PG] Ep  8550/10000 | Eval Reward:    7.88 | Success:  65.0% | Time: 256.0s
+  [MLP-PG] Ep  8600/10000 | Eval Reward:    7.89 | Success:  65.0% | Time: 257.1s
+  [MLP-PG] Ep  8650/10000 | Eval Reward:    9.71 | Success:  80.0% | Time: 258.2s
+  [MLP-PG] Ep  8700/10000 | Eval Reward:   10.87 | Success:  90.0% | Time: 259.2s
+  [MLP-PG] Ep  8750/10000 | Eval Reward:    3.97 | Success:  35.0% | Time: 260.2s
+  [MLP-PG] Ep  8800/10000 | Eval Reward:    5.12 | Success:  45.0% | Time: 261.5s
+  [MLP-PG] Ep  8850/10000 | Eval Reward:    6.36 | Success:  55.0% | Time: 262.7s
+  [MLP-PG] Ep  8900/10000 | Eval Reward:    8.92 | Success:  75.0% | Time: 263.8s
+  [MLP-PG] Ep  8950/10000 | Eval Reward:    8.96 | Success:  75.0% | Time: 264.9s
+  [MLP-PG] Ep  9000/10000 | Eval Reward:    8.99 | Success:  75.0% | Time: 265.9s
+  [MLP-PG] Ep  9050/10000 | Eval Reward:   10.98 | Success:  90.0% | Time: 266.9s
+  [MLP-PG] Ep  9100/10000 | Eval Reward:    9.71 | Success:  80.0% | Time: 267.9s
+  [MLP-PG] Ep  9150/10000 | Eval Reward:    6.12 | Success:  55.0% | Time: 269.0s
+  [MLP-PG] Ep  9200/10000 | Eval Reward:    8.12 | Success:  70.0% | Time: 270.2s
+  [MLP-PG] Ep  9250/10000 | Eval Reward:    7.52 | Success:  65.0% | Time: 271.2s
+  [MLP-PG] Ep  9300/10000 | Eval Reward:    9.06 | Success:  75.0% | Time: 272.3s
+  [MLP-PG] Ep  9350/10000 | Eval Reward:    8.63 | Success:  70.0% | Time: 273.4s
+  [MLP-PG] Ep  9400/10000 | Eval Reward:    7.64 | Success:  65.0% | Time: 274.5s
+  [MLP-PG] Ep  9450/10000 | Eval Reward:    7.10 | Success:  60.0% | Time: 275.6s
+  [MLP-PG] Ep  9500/10000 | Eval Reward:    3.76 | Success:  30.0% | Time: 276.9s
+  [MLP-PG] Ep  9550/10000 | Eval Reward:    7.68 | Success:  65.0% | Time: 278.0s
+  [MLP-PG] Ep  9600/10000 | Eval Reward:    3.85 | Success:  35.0% | Time: 279.1s
+  [MLP-PG] Ep  9650/10000 | Eval Reward:    3.86 | Success:  35.0% | Time: 280.2s
+  [MLP-PG] Ep  9700/10000 | Eval Reward:    3.40 | Success:  35.0% | Time: 281.4s
+  [MLP-PG] Ep  9750/10000 | Eval Reward:    6.95 | Success:  60.0% | Time: 282.6s
+  [MLP-PG] Ep  9800/10000 | Eval Reward:    9.36 | Success:  75.0% | Time: 283.6s
+  [MLP-PG] Ep  9850/10000 | Eval Reward:    8.99 | Success:  75.0% | Time: 284.7s
+  [MLP-PG] Ep  9900/10000 | Eval Reward:    5.52 | Success:  50.0% | Time: 286.0s
+  [MLP-PG] Ep  9950/10000 | Eval Reward:    3.06 | Success:  30.0% | Time: 287.3s
+  [MLP-PG] Ep 10000/10000 | Eval Reward:    7.66 | Success:  65.0% | Time: 288.8s
+  [MLP-PG] Training complete in 288.8s
+
+Training DQN...
+  [DQN] Ep    50/10000 | Eval Reward:   -4.24 | Success:   0.0% | Time: 6.1s
+  [DQN] Ep   100/10000 | Eval Reward:   -3.96 | Success:   0.0% | Time: 12.3s
+  [DQN] Ep   150/10000 | Eval Reward:   -2.10 | Success:   5.0% | Time: 18.4s
+  [DQN] Ep   200/10000 | Eval Reward:    3.16 | Success:  40.0% | Time: 24.4s
+  [DQN] Ep   250/10000 | Eval Reward:    2.25 | Success:  35.0% | Time: 29.6s
+  [DQN] Ep   300/10000 | Eval Reward:    5.14 | Success:  55.0% | Time: 34.6s
+  [DQN] Ep   350/10000 | Eval Reward:    6.62 | Success:  60.0% | Time: 39.7s
+  [DQN] Ep   400/10000 | Eval Reward:    3.45 | Success:  40.0% | Time: 44.2s
+  [DQN] Ep   450/10000 | Eval Reward:    4.33 | Success:  50.0% | Time: 49.2s
+  [DQN] Ep   500/10000 | Eval Reward:    7.05 | Success:  65.0% | Time: 53.5s
+  [DQN] Ep   550/10000 | Eval Reward:    9.25 | Success:  80.0% | Time: 57.7s
+  [DQN] Ep   600/10000 | Eval Reward:    5.60 | Success:  55.0% | Time: 61.8s
+  [DQN] Ep   650/10000 | Eval Reward:    6.46 | Success:  55.0% | Time: 65.9s
+  [DQN] Ep   700/10000 | Eval Reward:    9.12 | Success:  75.0% | Time: 69.3s
+  [DQN] Ep   750/10000 | Eval Reward:    6.75 | Success:  60.0% | Time: 73.2s
+  [DQN] Ep   800/10000 | Eval Reward:    6.29 | Success:  60.0% | Time: 77.2s
+  [DQN] Ep   850/10000 | Eval Reward:    7.70 | Success:  70.0% | Time: 81.1s
+  [DQN] Ep   900/10000 | Eval Reward:    7.85 | Success:  70.0% | Time: 84.6s
+  [DQN] Ep   950/10000 | Eval Reward:    5.17 | Success:  50.0% | Time: 88.5s
+  [DQN] Ep  1000/10000 | Eval Reward:    4.46 | Success:  50.0% | Time: 92.9s
+  [DQN] Ep  1050/10000 | Eval Reward:    9.94 | Success:  85.0% | Time: 96.6s
+  [DQN] Ep  1100/10000 | Eval Reward:    9.29 | Success:  80.0% | Time: 100.2s
+  [DQN] Ep  1150/10000 | Eval Reward:    6.38 | Success:  60.0% | Time: 104.0s
+  [DQN] Ep  1200/10000 | Eval Reward:    8.88 | Success:  75.0% | Time: 107.6s
+  [DQN] Ep  1250/10000 | Eval Reward:    8.99 | Success:  75.0% | Time: 111.3s
+  [DQN] Ep  1300/10000 | Eval Reward:    8.88 | Success:  75.0% | Time: 114.6s
+  [DQN] Ep  1350/10000 | Eval Reward:    6.76 | Success:  60.0% | Time: 118.6s
+  [DQN] Ep  1400/10000 | Eval Reward:    7.69 | Success:  65.0% | Time: 122.5s
+  [DQN] Ep  1450/10000 | Eval Reward:    9.37 | Success:  80.0% | Time: 126.1s
+  [DQN] Ep  1500/10000 | Eval Reward:    8.79 | Success:  75.0% | Time: 129.9s
+  [DQN] Ep  1550/10000 | Eval Reward:    6.91 | Success:  65.0% | Time: 133.4s
+  [DQN] Ep  1600/10000 | Eval Reward:    4.72 | Success:  50.0% | Time: 136.9s
+  [DQN] Ep  1650/10000 | Eval Reward:    6.52 | Success:  60.0% | Time: 141.4s
+  [DQN] Ep  1700/10000 | Eval Reward:    9.22 | Success:  80.0% | Time: 145.3s
+  [DQN] Ep  1750/10000 | Eval Reward:    8.47 | Success:  75.0% | Time: 149.1s
+  [DQN] Ep  1800/10000 | Eval Reward:    9.92 | Success:  85.0% | Time: 152.2s
+  [DQN] Ep  1850/10000 | Eval Reward:   10.88 | Success:  90.0% | Time: 155.3s
+  [DQN] Ep  1900/10000 | Eval Reward:   10.95 | Success:  90.0% | Time: 158.6s
+  [DQN] Ep  1950/10000 | Eval Reward:    6.96 | Success:  65.0% | Time: 161.9s
+  [DQN] Ep  2000/10000 | Eval Reward:    7.88 | Success:  70.0% | Time: 165.6s
+  [DQN] Ep  2050/10000 | Eval Reward:    9.83 | Success:  80.0% | Time: 168.8s
+  [DQN] Ep  2100/10000 | Eval Reward:   11.14 | Success:  90.0% | Time: 171.8s
+  [DQN] Ep  2150/10000 | Eval Reward:   10.03 | Success:  80.0% | Time: 174.7s
+  [DQN] Ep  2200/10000 | Eval Reward:   10.20 | Success:  85.0% | Time: 177.8s
+  [DQN] Ep  2250/10000 | Eval Reward:   11.12 | Success:  90.0% | Time: 181.0s
+  [DQN] Ep  2300/10000 | Eval Reward:   10.46 | Success:  85.0% | Time: 184.2s
+  [DQN] Ep  2350/10000 | Eval Reward:    9.71 | Success:  80.0% | Time: 187.2s
+  [DQN] Ep  2400/10000 | Eval Reward:   10.35 | Success:  85.0% | Time: 190.3s
+  [DQN] Ep  2450/10000 | Eval Reward:   10.05 | Success:  85.0% | Time: 193.8s
+  [DQN] Ep  2500/10000 | Eval Reward:   11.72 | Success:  95.0% | Time: 197.0s
+  [DQN] Ep  2550/10000 | Eval Reward:    9.28 | Success:  80.0% | Time: 200.2s
+  [DQN] Ep  2600/10000 | Eval Reward:    9.34 | Success:  80.0% | Time: 203.6s
+  [DQN] Ep  2650/10000 | Eval Reward:   10.13 | Success:  85.0% | Time: 206.5s
+  [DQN] Ep  2700/10000 | Eval Reward:   11.88 | Success:  95.0% | Time: 209.8s
+  [DQN] Ep  2750/10000 | Eval Reward:   11.89 | Success:  95.0% | Time: 212.6s
+  [DQN] Ep  2800/10000 | Eval Reward:   12.63 | Success: 100.0% | Time: 215.6s
+  [DQN] Ep  2850/10000 | Eval Reward:   11.67 | Success:  95.0% | Time: 218.8s
+  [DQN] Ep  2900/10000 | Eval Reward:    9.91 | Success:  85.0% | Time: 221.7s
+  [DQN] Ep  2950/10000 | Eval Reward:   11.64 | Success:  95.0% | Time: 224.5s
+  [DQN] Ep  3000/10000 | Eval Reward:   10.84 | Success:  90.0% | Time: 227.2s
+  [DQN] Ep  3050/10000 | Eval Reward:   12.64 | Success: 100.0% | Time: 230.1s
+  [DQN] Ep  3100/10000 | Eval Reward:   10.70 | Success:  85.0% | Time: 233.0s
+  [DQN] Ep  3150/10000 | Eval Reward:   11.01 | Success:  90.0% | Time: 235.7s
+  [DQN] Ep  3200/10000 | Eval Reward:   10.93 | Success:  90.0% | Time: 238.7s
+  [DQN] Ep  3250/10000 | Eval Reward:   11.96 | Success:  95.0% | Time: 241.7s
+  [DQN] Ep  3300/10000 | Eval Reward:    9.56 | Success:  80.0% | Time: 245.0s
+  [DQN] Ep  3350/10000 | Eval Reward:    7.45 | Success:  65.0% | Time: 248.1s
+  [DQN] Ep  3400/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 251.2s
+  [DQN] Ep  3450/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 253.9s
+  [DQN] Ep  3500/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 256.6s
+  [DQN] Ep  3550/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 259.0s
+  [DQN] Ep  3600/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 261.7s
+  [DQN] Ep  3650/10000 | Eval Reward:   11.96 | Success:  95.0% | Time: 264.5s
+  [DQN] Ep  3700/10000 | Eval Reward:   10.77 | Success:  90.0% | Time: 267.1s
+  [DQN] Ep  3750/10000 | Eval Reward:   10.95 | Success:  90.0% | Time: 269.9s
+  [DQN] Ep  3800/10000 | Eval Reward:   11.72 | Success:  95.0% | Time: 273.3s
+  [DQN] Ep  3850/10000 | Eval Reward:   10.48 | Success:  85.0% | Time: 276.3s
+  [DQN] Ep  3900/10000 | Eval Reward:    9.25 | Success:  75.0% | Time: 279.3s
+  [DQN] Ep  3950/10000 | Eval Reward:    9.54 | Success:  80.0% | Time: 281.9s
+  [DQN] Ep  4000/10000 | Eval Reward:    9.95 | Success:  85.0% | Time: 284.8s
+  [DQN] Ep  4050/10000 | Eval Reward:   11.67 | Success:  95.0% | Time: 287.5s
+  [DQN] Ep  4100/10000 | Eval Reward:   11.64 | Success:  95.0% | Time: 290.4s
+  [DQN] Ep  4150/10000 | Eval Reward:   10.69 | Success:  90.0% | Time: 293.3s
+  [DQN] Ep  4200/10000 | Eval Reward:   12.64 | Success: 100.0% | Time: 296.0s
+  [DQN] Ep  4250/10000 | Eval Reward:    9.29 | Success:  80.0% | Time: 298.8s
+  [DQN] Ep  4300/10000 | Eval Reward:   11.89 | Success:  95.0% | Time: 302.0s
+  [DQN] Ep  4350/10000 | Eval Reward:   11.90 | Success:  95.0% | Time: 304.8s
+  [DQN] Ep  4400/10000 | Eval Reward:   11.71 | Success:  95.0% | Time: 308.0s
+  [DQN] Ep  4450/10000 | Eval Reward:   11.89 | Success:  95.0% | Time: 310.9s
+  [DQN] Ep  4500/10000 | Eval Reward:   11.10 | Success:  90.0% | Time: 313.9s
+  [DQN] Ep  4550/10000 | Eval Reward:    8.63 | Success:  75.0% | Time: 317.0s
+  [DQN] Ep  4600/10000 | Eval Reward:    8.90 | Success:  75.0% | Time: 320.4s
+  [DQN] Ep  4650/10000 | Eval Reward:   10.68 | Success:  85.0% | Time: 323.4s
+  [DQN] Ep  4700/10000 | Eval Reward:   12.65 | Success: 100.0% | Time: 326.0s
+  [DQN] Ep  4750/10000 | Eval Reward:   10.57 | Success:  85.0% | Time: 329.1s
+  [DQN] Ep  4800/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 331.9s
+  [DQN] Ep  4850/10000 | Eval Reward:   10.37 | Success:  85.0% | Time: 334.8s
+  [DQN] Ep  4900/10000 | Eval Reward:   12.10 | Success:  95.0% | Time: 337.9s
+  [DQN] Ep  4950/10000 | Eval Reward:   11.96 | Success:  95.0% | Time: 340.9s
+  [DQN] Ep  5000/10000 | Eval Reward:   11.71 | Success:  95.0% | Time: 343.4s
+  [DQN] Ep  5050/10000 | Eval Reward:   11.96 | Success:  95.0% | Time: 345.9s
+  [DQN] Ep  5100/10000 | Eval Reward:   11.72 | Success:  95.0% | Time: 348.8s
+  [DQN] Ep  5150/10000 | Eval Reward:   11.95 | Success:  95.0% | Time: 351.6s
+  [DQN] Ep  5200/10000 | Eval Reward:    7.75 | Success:  70.0% | Time: 354.5s
+  [DQN] Ep  5250/10000 | Eval Reward:   10.27 | Success:  85.0% | Time: 357.3s
+  [DQN] Ep  5300/10000 | Eval Reward:   11.69 | Success:  95.0% | Time: 359.9s
+  [DQN] Ep  5350/10000 | Eval Reward:   10.99 | Success:  90.0% | Time: 362.5s
+  [DQN] Ep  5400/10000 | Eval Reward:   10.05 | Success:  85.0% | Time: 365.1s
+  [DQN] Ep  5450/10000 | Eval Reward:   10.90 | Success:  90.0% | Time: 368.5s
+  [DQN] Ep  5500/10000 | Eval Reward:    9.86 | Success:  80.0% | Time: 371.6s
+  [DQN] Ep  5550/10000 | Eval Reward:   11.67 | Success:  95.0% | Time: 374.1s
+  [DQN] Ep  5600/10000 | Eval Reward:   10.71 | Success:  90.0% | Time: 376.7s
+  [DQN] Ep  5650/10000 | Eval Reward:   10.25 | Success:  85.0% | Time: 379.5s
+  [DQN] Ep  5700/10000 | Eval Reward:   10.87 | Success:  90.0% | Time: 382.7s
+  [DQN] Ep  5750/10000 | Eval Reward:   10.90 | Success:  90.0% | Time: 385.2s
+  [DQN] Ep  5800/10000 | Eval Reward:    8.64 | Success:  75.0% | Time: 387.8s
+  [DQN] Ep  5850/10000 | Eval Reward:   10.89 | Success:  90.0% | Time: 390.7s
+  [DQN] Ep  5900/10000 | Eval Reward:   10.90 | Success:  90.0% | Time: 393.3s
+  [DQN] Ep  5950/10000 | Eval Reward:   10.90 | Success:  90.0% | Time: 396.5s
+  [DQN] Ep  6000/10000 | Eval Reward:    9.69 | Success:  80.0% | Time: 399.4s
+  [DQN] Ep  6050/10000 | Eval Reward:    8.95 | Success:  75.0% | Time: 402.6s
+  [DQN] Ep  6100/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 405.6s
+  [DQN] Ep  6150/10000 | Eval Reward:    9.10 | Success:  75.0% | Time: 408.5s
+  [DQN] Ep  6200/10000 | Eval Reward:   10.95 | Success:  90.0% | Time: 411.3s
+  [DQN] Ep  6250/10000 | Eval Reward:   11.85 | Success:  95.0% | Time: 414.0s
+  [DQN] Ep  6300/10000 | Eval Reward:   10.87 | Success:  90.0% | Time: 416.6s
+  [DQN] Ep  6350/10000 | Eval Reward:   11.71 | Success:  95.0% | Time: 419.3s
+  [DQN] Ep  6400/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 422.2s
+  [DQN] Ep  6450/10000 | Eval Reward:   10.07 | Success:  80.0% | Time: 425.2s
+  [DQN] Ep  6500/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 427.8s
+  [DQN] Ep  6550/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 430.4s
+  [DQN] Ep  6600/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 433.5s
+  [DQN] Ep  6650/10000 | Eval Reward:   11.72 | Success:  95.0% | Time: 436.5s
+  [DQN] Ep  6700/10000 | Eval Reward:   11.21 | Success:  90.0% | Time: 439.6s
+  [DQN] Ep  6750/10000 | Eval Reward:   11.86 | Success:  95.0% | Time: 442.7s
+  [DQN] Ep  6800/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 445.3s
+  [DQN] Ep  6850/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 448.1s
+  [DQN] Ep  6900/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 451.0s
+  [DQN] Ep  6950/10000 | Eval Reward:   10.21 | Success:  85.0% | Time: 453.8s
+  [DQN] Ep  7000/10000 | Eval Reward:   10.89 | Success:  90.0% | Time: 456.6s
+  [DQN] Ep  7050/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 459.8s
+  [DQN] Ep  7100/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 462.7s
+  [DQN] Ep  7150/10000 | Eval Reward:    9.12 | Success:  80.0% | Time: 465.3s
+  [DQN] Ep  7200/10000 | Eval Reward:    9.94 | Success:  85.0% | Time: 468.4s
+  [DQN] Ep  7250/10000 | Eval Reward:    9.19 | Success:  80.0% | Time: 471.4s
+  [DQN] Ep  7300/10000 | Eval Reward:   10.93 | Success:  90.0% | Time: 474.4s
+  [DQN] Ep  7350/10000 | Eval Reward:    8.20 | Success:  75.0% | Time: 477.4s
+  [DQN] Ep  7400/10000 | Eval Reward:   10.04 | Success:  85.0% | Time: 480.4s
+  [DQN] Ep  7450/10000 | Eval Reward:   10.88 | Success:  90.0% | Time: 483.6s
+  [DQN] Ep  7500/10000 | Eval Reward:   10.08 | Success:  85.0% | Time: 486.7s
+  [DQN] Ep  7550/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 489.6s
+  [DQN] Ep  7600/10000 | Eval Reward:    9.92 | Success:  85.0% | Time: 492.8s
+  [DQN] Ep  7650/10000 | Eval Reward:   11.87 | Success:  95.0% | Time: 495.7s
+  [DQN] Ep  7700/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 498.8s
+  [DQN] Ep  7750/10000 | Eval Reward:   12.64 | Success: 100.0% | Time: 501.6s
+  [DQN] Ep  7800/10000 | Eval Reward:   11.86 | Success:  95.0% | Time: 504.4s
+  [DQN] Ep  7850/10000 | Eval Reward:   10.28 | Success:  85.0% | Time: 507.5s
+  [DQN] Ep  7900/10000 | Eval Reward:   11.86 | Success:  95.0% | Time: 510.3s
+  [DQN] Ep  7950/10000 | Eval Reward:   10.71 | Success:  85.0% | Time: 513.0s
+  [DQN] Ep  8000/10000 | Eval Reward:   11.82 | Success:  95.0% | Time: 516.1s
+  [DQN] Ep  8050/10000 | Eval Reward:   11.86 | Success:  95.0% | Time: 518.8s
+  [DQN] Ep  8100/10000 | Eval Reward:   11.01 | Success:  90.0% | Time: 521.4s
+  [DQN] Ep  8150/10000 | Eval Reward:   10.85 | Success:  90.0% | Time: 524.9s
+  [DQN] Ep  8200/10000 | Eval Reward:    8.82 | Success:  75.0% | Time: 527.7s
+  [DQN] Ep  8250/10000 | Eval Reward:   11.68 | Success:  95.0% | Time: 530.7s
+  [DQN] Ep  8300/10000 | Eval Reward:   11.69 | Success:  95.0% | Time: 533.6s
+  [DQN] Ep  8350/10000 | Eval Reward:    9.58 | Success:  80.0% | Time: 536.9s
+  [DQN] Ep  8400/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 540.1s
+  [DQN] Ep  8450/10000 | Eval Reward:   12.64 | Success: 100.0% | Time: 542.6s
+  [DQN] Ep  8500/10000 | Eval Reward:   12.68 | Success: 100.0% | Time: 545.7s
+  [DQN] Ep  8550/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 548.5s
+  [DQN] Ep  8600/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 551.3s
+  [DQN] Ep  8650/10000 | Eval Reward:   10.75 | Success:  90.0% | Time: 554.0s
+  [DQN] Ep  8700/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 556.4s
+  [DQN] Ep  8750/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 559.1s
+  [DQN] Ep  8800/10000 | Eval Reward:   11.94 | Success:  95.0% | Time: 561.9s
+  [DQN] Ep  8850/10000 | Eval Reward:   11.71 | Success:  95.0% | Time: 564.9s
+  [DQN] Ep  8900/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 567.4s
+  [DQN] Ep  8950/10000 | Eval Reward:   10.89 | Success:  90.0% | Time: 570.2s
+  [DQN] Ep  9000/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 572.9s
+  [DQN] Ep  9050/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 575.6s
+  [DQN] Ep  9100/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 578.5s
+  [DQN] Ep  9150/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 581.3s
+  [DQN] Ep  9200/10000 | Eval Reward:   11.96 | Success:  95.0% | Time: 584.3s
+  [DQN] Ep  9250/10000 | Eval Reward:   11.04 | Success:  90.0% | Time: 587.5s
+  [DQN] Ep  9300/10000 | Eval Reward:   11.85 | Success:  95.0% | Time: 590.3s
+  [DQN] Ep  9350/10000 | Eval Reward:   11.90 | Success:  95.0% | Time: 593.1s
+  [DQN] Ep  9400/10000 | Eval Reward:   11.90 | Success:  95.0% | Time: 595.7s
+  [DQN] Ep  9450/10000 | Eval Reward:   11.85 | Success:  95.0% | Time: 598.7s
+  [DQN] Ep  9500/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 601.6s
+  [DQN] Ep  9550/10000 | Eval Reward:   11.85 | Success:  95.0% | Time: 604.5s
+  [DQN] Ep  9600/10000 | Eval Reward:   11.89 | Success:  95.0% | Time: 607.2s
+  [DQN] Ep  9650/10000 | Eval Reward:    8.25 | Success:  70.0% | Time: 610.1s
+  [DQN] Ep  9700/10000 | Eval Reward:   12.67 | Success: 100.0% | Time: 612.6s
+  [DQN] Ep  9750/10000 | Eval Reward:   11.85 | Success:  95.0% | Time: 615.7s
+  [DQN] Ep  9800/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 618.2s
+  [DQN] Ep  9850/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 621.2s
+  [DQN] Ep  9900/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 624.3s
+  [DQN] Ep  9950/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 627.1s
+  [DQN] Ep 10000/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 629.9s
+  [DQN] Training complete in 629.9s
+
+Training PPO...
+  [PPO] Ep    50/10000 | Eval Reward:   -6.36 | Success:   0.0% | Time: 1.9s
+  [PPO] Ep   100/10000 | Eval Reward:   -4.72 | Success:   0.0% | Time: 3.8s
+  [PPO] Ep   150/10000 | Eval Reward:   -5.17 | Success:   0.0% | Time: 5.6s
+  [PPO] Ep   200/10000 | Eval Reward:   -4.18 | Success:   0.0% | Time: 7.5s
+  [PPO] Ep   250/10000 | Eval Reward:   -4.72 | Success:   0.0% | Time: 9.3s
+  [PPO] Ep   300/10000 | Eval Reward:   -6.32 | Success:   0.0% | Time: 11.2s
+  [PPO] Ep   350/10000 | Eval Reward:   -6.09 | Success:   0.0% | Time: 13.0s
+  [PPO] Ep   400/10000 | Eval Reward:   -4.74 | Success:   0.0% | Time: 15.0s
+  [PPO] Ep   450/10000 | Eval Reward:   -4.46 | Success:   0.0% | Time: 16.9s
+  [PPO] Ep   500/10000 | Eval Reward:   -4.35 | Success:   0.0% | Time: 18.7s
+  [PPO] Ep   550/10000 | Eval Reward:   -3.33 | Success:   0.0% | Time: 20.6s
+  [PPO] Ep   600/10000 | Eval Reward:   -3.23 | Success:   0.0% | Time: 22.4s
+  [PPO] Ep   650/10000 | Eval Reward:   -3.31 | Success:   0.0% | Time: 24.3s
+  [PPO] Ep   700/10000 | Eval Reward:   -3.06 | Success:   0.0% | Time: 26.1s
+  [PPO] Ep   750/10000 | Eval Reward:   -2.13 | Success:   5.0% | Time: 28.0s
+  [PPO] Ep   800/10000 | Eval Reward:   -2.55 | Success:   0.0% | Time: 29.9s
+  [PPO] Ep   850/10000 | Eval Reward:   -1.77 | Success:   0.0% | Time: 31.7s
+  [PPO] Ep   900/10000 | Eval Reward:   -1.74 | Success:   5.0% | Time: 33.5s
+  [PPO] Ep   950/10000 | Eval Reward:   -2.32 | Success:   0.0% | Time: 35.2s
+  [PPO] Ep  1000/10000 | Eval Reward:   -2.59 | Success:   0.0% | Time: 37.1s
+  [PPO] Ep  1050/10000 | Eval Reward:   -2.17 | Success:   5.0% | Time: 38.8s
+  [PPO] Ep  1100/10000 | Eval Reward:    0.04 | Success:  15.0% | Time: 40.6s
+  [PPO] Ep  1150/10000 | Eval Reward:    2.01 | Success:  30.0% | Time: 42.2s
+  [PPO] Ep  1200/10000 | Eval Reward:    3.04 | Success:  35.0% | Time: 44.0s
+  [PPO] Ep  1250/10000 | Eval Reward:    0.74 | Success:  20.0% | Time: 45.7s
+  [PPO] Ep  1300/10000 | Eval Reward:    0.68 | Success:  20.0% | Time: 47.3s
+  [PPO] Ep  1350/10000 | Eval Reward:    0.80 | Success:  25.0% | Time: 49.1s
+  [PPO] Ep  1400/10000 | Eval Reward:   -0.23 | Success:  15.0% | Time: 50.7s
+  [PPO] Ep  1450/10000 | Eval Reward:    0.98 | Success:  25.0% | Time: 52.4s
+  [PPO] Ep  1500/10000 | Eval Reward:    5.15 | Success:  55.0% | Time: 53.9s
+  [PPO] Ep  1550/10000 | Eval Reward:    4.14 | Success:  50.0% | Time: 55.5s
+  [PPO] Ep  1600/10000 | Eval Reward:    6.73 | Success:  65.0% | Time: 57.1s
+  [PPO] Ep  1650/10000 | Eval Reward:    6.06 | Success:  60.0% | Time: 58.6s
+  [PPO] Ep  1700/10000 | Eval Reward:    5.96 | Success:  60.0% | Time: 60.1s
+  [PPO] Ep  1750/10000 | Eval Reward:    6.63 | Success:  65.0% | Time: 61.6s
+  [PPO] Ep  1800/10000 | Eval Reward:    2.90 | Success:  40.0% | Time: 63.2s
+  [PPO] Ep  1850/10000 | Eval Reward:    2.30 | Success:  35.0% | Time: 64.8s
+  [PPO] Ep  1900/10000 | Eval Reward:    5.62 | Success:  60.0% | Time: 66.3s
+  [PPO] Ep  1950/10000 | Eval Reward:    7.23 | Success:  70.0% | Time: 67.7s
+  [PPO] Ep  2000/10000 | Eval Reward:    5.58 | Success:  60.0% | Time: 69.2s
+  [PPO] Ep  2050/10000 | Eval Reward:    6.52 | Success:  65.0% | Time: 70.7s
+  [PPO] Ep  2100/10000 | Eval Reward:    6.53 | Success:  65.0% | Time: 72.1s
+  [PPO] Ep  2150/10000 | Eval Reward:    5.08 | Success:  55.0% | Time: 73.6s
+  [PPO] Ep  2200/10000 | Eval Reward:    5.85 | Success:  60.0% | Time: 75.0s
+  [PPO] Ep  2250/10000 | Eval Reward:    6.35 | Success:  65.0% | Time: 76.5s
+  [PPO] Ep  2300/10000 | Eval Reward:    6.31 | Success:  65.0% | Time: 77.9s
+  [PPO] Ep  2350/10000 | Eval Reward:    4.78 | Success:  55.0% | Time: 79.4s
+  [PPO] Ep  2400/10000 | Eval Reward:    6.53 | Success:  65.0% | Time: 80.8s
+  [PPO] Ep  2450/10000 | Eval Reward:    6.40 | Success:  65.0% | Time: 82.2s
+  [PPO] Ep  2500/10000 | Eval Reward:    6.42 | Success:  65.0% | Time: 83.7s
+  [PPO] Ep  2550/10000 | Eval Reward:    7.89 | Success:  75.0% | Time: 85.0s
+  [PPO] Ep  2600/10000 | Eval Reward:    5.54 | Success:  60.0% | Time: 86.3s
+  [PPO] Ep  2650/10000 | Eval Reward:    5.54 | Success:  60.0% | Time: 87.6s
+  [PPO] Ep  2700/10000 | Eval Reward:    7.15 | Success:  70.0% | Time: 89.0s
+  [PPO] Ep  2750/10000 | Eval Reward:    7.11 | Success:  70.0% | Time: 90.1s
+  [PPO] Ep  2800/10000 | Eval Reward:    6.54 | Success:  65.0% | Time: 91.5s
+  [PPO] Ep  2850/10000 | Eval Reward:    7.20 | Success:  70.0% | Time: 92.9s
+  [PPO] Ep  2900/10000 | Eval Reward:    6.54 | Success:  65.0% | Time: 94.1s
+  [PPO] Ep  2950/10000 | Eval Reward:    7.04 | Success:  70.0% | Time: 95.5s
+  [PPO] Ep  3000/10000 | Eval Reward:    8.74 | Success:  80.0% | Time: 96.7s
+  [PPO] Ep  3050/10000 | Eval Reward:    8.08 | Success:  75.0% | Time: 97.9s
+  [PPO] Ep  3100/10000 | Eval Reward:    8.85 | Success:  80.0% | Time: 99.1s
+  [PPO] Ep  3150/10000 | Eval Reward:    9.06 | Success:  80.0% | Time: 100.2s
+  [PPO] Ep  3200/10000 | Eval Reward:   10.04 | Success:  85.0% | Time: 101.3s
+  [PPO] Ep  3250/10000 | Eval Reward:   11.61 | Success:  95.0% | Time: 102.4s
+  [PPO] Ep  3300/10000 | Eval Reward:    8.65 | Success:  75.0% | Time: 103.6s
+  [PPO] Ep  3350/10000 | Eval Reward:    9.45 | Success:  80.0% | Time: 104.7s
+  [PPO] Ep  3400/10000 | Eval Reward:   10.03 | Success:  85.0% | Time: 105.8s
+  [PPO] Ep  3450/10000 | Eval Reward:   10.02 | Success:  85.0% | Time: 106.8s
+  [PPO] Ep  3500/10000 | Eval Reward:   11.03 | Success:  90.0% | Time: 108.0s
+  [PPO] Ep  3550/10000 | Eval Reward:   11.63 | Success:  95.0% | Time: 108.9s
+  [PPO] Ep  3600/10000 | Eval Reward:   11.64 | Success:  95.0% | Time: 110.0s
+  [PPO] Ep  3650/10000 | Eval Reward:   10.90 | Success:  90.0% | Time: 111.1s
+  [PPO] Ep  3700/10000 | Eval Reward:    9.93 | Success:  85.0% | Time: 112.1s
+  [PPO] Ep  3750/10000 | Eval Reward:    9.93 | Success:  85.0% | Time: 113.2s
+  [PPO] Ep  3800/10000 | Eval Reward:    6.39 | Success:  60.0% | Time: 114.2s
+  [PPO] Ep  3850/10000 | Eval Reward:    8.23 | Success:  75.0% | Time: 115.3s
+  [PPO] Ep  3900/10000 | Eval Reward:    9.00 | Success:  80.0% | Time: 116.2s
+  [PPO] Ep  3950/10000 | Eval Reward:    9.75 | Success:  85.0% | Time: 117.2s
+  [PPO] Ep  4000/10000 | Eval Reward:    9.75 | Success:  85.0% | Time: 118.3s
+  [PPO] Ep  4050/10000 | Eval Reward:    9.76 | Success:  85.0% | Time: 119.2s
+  [PPO] Ep  4100/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 120.2s
+  [PPO] Ep  4150/10000 | Eval Reward:    9.95 | Success:  85.0% | Time: 121.1s
+  [PPO] Ep  4200/10000 | Eval Reward:    9.01 | Success:  80.0% | Time: 122.2s
+  [PPO] Ep  4250/10000 | Eval Reward:   10.91 | Success:  90.0% | Time: 123.1s
+  [PPO] Ep  4300/10000 | Eval Reward:   10.17 | Success:  85.0% | Time: 124.1s
+  [PPO] Ep  4350/10000 | Eval Reward:   10.16 | Success:  85.0% | Time: 125.1s
+  [PPO] Ep  4400/10000 | Eval Reward:   11.67 | Success:  95.0% | Time: 126.0s
+  [PPO] Ep  4450/10000 | Eval Reward:   10.91 | Success:  90.0% | Time: 127.0s
+  [PPO] Ep  4500/10000 | Eval Reward:   10.91 | Success:  90.0% | Time: 127.9s
+  [PPO] Ep  4550/10000 | Eval Reward:   10.91 | Success:  90.0% | Time: 128.9s
+  [PPO] Ep  4600/10000 | Eval Reward:   11.69 | Success:  95.0% | Time: 129.8s
+  [PPO] Ep  4650/10000 | Eval Reward:   10.92 | Success:  90.0% | Time: 130.7s
+  [PPO] Ep  4700/10000 | Eval Reward:   10.93 | Success:  90.0% | Time: 131.6s
+  [PPO] Ep  4750/10000 | Eval Reward:   11.69 | Success:  95.0% | Time: 132.5s
+  [PPO] Ep  4800/10000 | Eval Reward:   10.20 | Success:  85.0% | Time: 133.4s
+  [PPO] Ep  4850/10000 | Eval Reward:   10.19 | Success:  85.0% | Time: 134.3s
+  [PPO] Ep  4900/10000 | Eval Reward:   10.19 | Success:  85.0% | Time: 135.3s
+  [PPO] Ep  4950/10000 | Eval Reward:   10.19 | Success:  85.0% | Time: 136.2s
+  [PPO] Ep  5000/10000 | Eval Reward:   11.69 | Success:  95.0% | Time: 137.1s
+  [PPO] Ep  5050/10000 | Eval Reward:   11.69 | Success:  95.0% | Time: 137.9s
+  [PPO] Ep  5100/10000 | Eval Reward:   11.69 | Success:  95.0% | Time: 138.9s
+  [PPO] Ep  5150/10000 | Eval Reward:   10.94 | Success:  90.0% | Time: 139.8s
+  [PPO] Ep  5200/10000 | Eval Reward:    8.80 | Success:  75.0% | Time: 140.9s
+  [PPO] Ep  5250/10000 | Eval Reward:    9.71 | Success:  80.0% | Time: 142.0s
+  [PPO] Ep  5300/10000 | Eval Reward:   11.68 | Success:  95.0% | Time: 142.9s
+  [PPO] Ep  5350/10000 | Eval Reward:   11.68 | Success:  95.0% | Time: 143.8s
+  [PPO] Ep  5400/10000 | Eval Reward:   11.68 | Success:  95.0% | Time: 144.7s
+  [PPO] Ep  5450/10000 | Eval Reward:   11.69 | Success:  95.0% | Time: 145.6s
+  [PPO] Ep  5500/10000 | Eval Reward:   11.69 | Success:  95.0% | Time: 146.5s
+  [PPO] Ep  5550/10000 | Eval Reward:    9.90 | Success:  85.0% | Time: 147.4s
+  [PPO] Ep  5600/10000 | Eval Reward:   10.75 | Success:  90.0% | Time: 148.3s
+  [PPO] Ep  5650/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 149.2s
+  [PPO] Ep  5700/10000 | Eval Reward:    9.13 | Success:  80.0% | Time: 150.2s
+  [PPO] Ep  5750/10000 | Eval Reward:    9.12 | Success:  80.0% | Time: 151.1s
+  [PPO] Ep  5800/10000 | Eval Reward:   10.07 | Success:  85.0% | Time: 152.1s
+  [PPO] Ep  5850/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 153.0s
+  [PPO] Ep  5900/10000 | Eval Reward:    9.76 | Success:  85.0% | Time: 154.0s
+  [PPO] Ep  5950/10000 | Eval Reward:    9.78 | Success:  85.0% | Time: 154.8s
+  [PPO] Ep  6000/10000 | Eval Reward:    9.90 | Success:  85.0% | Time: 155.8s
+  [PPO] Ep  6050/10000 | Eval Reward:    8.91 | Success:  80.0% | Time: 156.8s
+  [PPO] Ep  6100/10000 | Eval Reward:    8.79 | Success:  80.0% | Time: 157.7s
+  [PPO] Ep  6150/10000 | Eval Reward:    9.90 | Success:  85.0% | Time: 158.6s
+  [PPO] Ep  6200/10000 | Eval Reward:    9.77 | Success:  85.0% | Time: 159.4s
+  [PPO] Ep  6250/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 160.3s
+  [PPO] Ep  6300/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 161.2s
+  [PPO] Ep  6350/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 162.1s
+  [PPO] Ep  6400/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 163.0s
+  [PPO] Ep  6450/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 163.9s
+  [PPO] Ep  6500/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 164.8s
+  [PPO] Ep  6550/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 165.7s
+  [PPO] Ep  6600/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 166.6s
+  [PPO] Ep  6650/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 167.5s
+  [PPO] Ep  6700/10000 | Eval Reward:    9.61 | Success:  80.0% | Time: 168.4s
+  [PPO] Ep  6750/10000 | Eval Reward:   10.22 | Success:  85.0% | Time: 169.4s
+  [PPO] Ep  6800/10000 | Eval Reward:   10.27 | Success:  85.0% | Time: 170.3s
+  [PPO] Ep  6850/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 171.2s
+  [PPO] Ep  6900/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 172.0s
+  [PPO] Ep  6950/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 172.9s
+  [PPO] Ep  7000/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 173.8s
+  [PPO] Ep  7050/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 174.7s
+  [PPO] Ep  7100/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 175.5s
+  [PPO] Ep  7150/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 176.5s
+  [PPO] Ep  7200/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 177.4s
+  [PPO] Ep  7250/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 178.2s
+  [PPO] Ep  7300/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 179.0s
+  [PPO] Ep  7350/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 179.9s
+  [PPO] Ep  7400/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 180.8s
+  [PPO] Ep  7450/10000 | Eval Reward:   10.74 | Success:  90.0% | Time: 181.6s
+  [PPO] Ep  7500/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 182.5s
+  [PPO] Ep  7550/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 183.3s
+  [PPO] Ep  7600/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 184.2s
+  [PPO] Ep  7650/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 185.0s
+  [PPO] Ep  7700/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 185.9s
+  [PPO] Ep  7750/10000 | Eval Reward:    9.77 | Success:  85.0% | Time: 186.8s
+  [PPO] Ep  7800/10000 | Eval Reward:   10.73 | Success:  90.0% | Time: 187.5s
+  [PPO] Ep  7850/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 188.4s
+  [PPO] Ep  7900/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 189.2s
+  [PPO] Ep  7950/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 190.1s
+  [PPO] Ep  8000/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 191.0s
+  [PPO] Ep  8050/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 191.8s
+  [PPO] Ep  8100/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 192.7s
+  [PPO] Ep  8150/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 193.5s
+  [PPO] Ep  8200/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 194.3s
+  [PPO] Ep  8250/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 195.1s
+  [PPO] Ep  8300/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 196.0s
+  [PPO] Ep  8350/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 196.8s
+  [PPO] Ep  8400/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 197.7s
+  [PPO] Ep  8450/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 198.6s
+  [PPO] Ep  8500/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 199.4s
+  [PPO] Ep  8550/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 200.2s
+  [PPO] Ep  8600/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 201.0s
+  [PPO] Ep  8650/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 201.9s
+  [PPO] Ep  8700/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 202.7s
+  [PPO] Ep  8750/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 203.6s
+  [PPO] Ep  8800/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 204.4s
+  [PPO] Ep  8850/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 205.3s
+  [PPO] Ep  8900/10000 | Eval Reward:    9.25 | Success:  80.0% | Time: 206.3s
+  [PPO] Ep  8950/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 207.1s
+  [PPO] Ep  9000/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 208.0s
+  [PPO] Ep  9050/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 208.8s
+  [PPO] Ep  9100/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 209.6s
+  [PPO] Ep  9150/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 210.4s
+  [PPO] Ep  9200/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 211.3s
+  [PPO] Ep  9250/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 212.2s
+  [PPO] Ep  9300/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 213.0s
+  [PPO] Ep  9350/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 213.9s
+  [PPO] Ep  9400/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 214.7s
+  [PPO] Ep  9450/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 215.6s
+  [PPO] Ep  9500/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 216.4s
+  [PPO] Ep  9550/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 217.4s
+  [PPO] Ep  9600/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 218.3s
+  [PPO] Ep  9650/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 219.0s
+  [PPO] Ep  9700/10000 | Eval Reward:    9.69 | Success:  80.0% | Time: 220.0s
+  [PPO] Ep  9750/10000 | Eval Reward:    9.69 | Success:  80.0% | Time: 220.9s
+  [PPO] Ep  9800/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 221.7s
+  [PPO] Ep  9850/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 222.5s
+  [PPO] Ep  9900/10000 | Eval Reward:   10.72 | Success:  90.0% | Time: 223.3s
+  [PPO] Ep  9950/10000 | Eval Reward:   11.70 | Success:  95.0% | Time: 224.0s
+  [PPO] Ep 10000/10000 | Eval Reward:   10.99 | Success:  90.0% | Time: 224.9s
+  [PPO] Training complete in 224.9s
+
+Testing generalization on larger grids...
+  Grid 8x8 | DILP     | Reward:   12.76 ± 0.50 | Success: 100.0% | Fidelity:  58.3%
+  Grid 8x8 | PPO      | Reward:   11.84 ± 3.84 | Success:  94.0%
+  Grid 8x8 | MLP-PG   | Reward:    7.75 ± 6.97 | Success:  66.0%
+  Grid 8x8 | DQN      | Reward:    9.56 ± 7.07 | Success:  82.0%
+  Grid 12x12 | DILP     | Reward:   11.92 ± 0.75 | Success: 100.0% | Fidelity:  61.1%
+  Grid 12x12 | PPO      | Reward:   11.26 ± 3.56 | Success:  96.0%
+  Grid 12x12 | MLP-PG   | Reward:    4.43 ± 10.23 | Success:  64.0%
+  Grid 12x12 | DQN      | Reward:   10.67 ± 5.26 | Success:  94.0%
+  Grid 16x16 | DILP     | Reward:   10.44 ± 5.23 | Success:  98.0% | Fidelity:  66.7%
+  Grid 16x16 | PPO      | Reward:   11.17 ± 1.00 | Success: 100.0%
+  Grid 16x16 | MLP-PG   | Reward:    0.87 ± 14.72 | Success:  66.0%
+  Grid 16x16 | DQN      | Reward:    8.33 ± 8.97 | Success:  90.0%
+
+──────────────────────────────────────────────────
+LEARNED FOL RULES (DILP V2)
+──────────────────────────────────────────────────
+  [1.046] LEFT :- door_open, key_west
+  [1.041] UP :- key_north
+  [0.936] LEFT :- key_west, key_here
+  [0.899] DOWN :- key_south
+  [0.854] RIGHT :- key_east
+  [0.844] UP :- key_north, door_north, ¬door_open
+  [0.771] RIGHT :- key_east
+  [0.761] RIGHT :- key_north, key_east
+  [0.722] UP :- door_open, key_north, goal_north
+  [0.664] LEFT :- has_key, goal_here, ¬door_east
+  [0.639] RIGHT :- has_key, door_open, goal_east
+  [0.626] LEFT :- key_west
+  [0.608] DOWN :- door_open, key_south, goal_south, ¬goal_east
+  [0.602] RIGHT :- door_open, key_east, goal_east, goal_here
+  [0.581] DOWN :- has_key, door_south, goal_here, ¬door_open
+  [0.536] UP :- key_north, door_north, goal_north, goal_here
+
+Model sizes:
+  DILP policy:  1037 parameters
+  DILP value:   5633 parameters
+  PPO:          39301 parameters
+  MLP-PG:       19844 parameters
+  DQN:          19844 parameters
+
+======================================================================
+  GENERATING PLOTS
+======================================================================
+
+  Saved: /scratch/cs22b053/xrl/results_curriculum/learning_curves.png
+  Saved: /scratch/cs22b053/xrl/results_curriculum/generalization.png
+  Saved: /scratch/cs22b053/xrl/results_curriculum/sample_efficiency.png
+
+  Saved raw results: /scratch/cs22b053/xrl/results_curriculum/results.json
+
+======================================================================
+  EXPERIMENT SUMMARY
+======================================================================
+
+  DILP:
+    Final Reward:         10.73 ± 0.00
+    Final Success Rate:  90.0% ± 0.0%
+
+  PPO:
+    Final Reward:         10.99 ± 0.00
+    Final Success Rate:  90.0% ± 0.0%
+
+  MLP-PG:
+    Final Reward:          7.66 ± 0.00
+    Final Success Rate:  65.0% ± 0.0%
+
+  DQN:
+    Final Reward:         10.74 ± 0.00
+    Final Success Rate:  90.0% ± 0.0%
+
+  Generalization (averaged across seeds):
+
+    Grid 8×8:
+      DILP    : reward=  12.76, success=100.0%, fidelity= 58.3%
+      PPO     : reward=  11.84, success= 94.0%
+      MLP-PG  : reward=   7.75, success= 66.0%
+      DQN     : reward=   9.56, success= 82.0%
+
+    Grid 12×12:
+      DILP    : reward=  11.92, success=100.0%, fidelity= 61.1%
+      PPO     : reward=  11.26, success= 96.0%
+      MLP-PG  : reward=   4.43, success= 64.0%
+      DQN     : reward=  10.67, success= 94.0%
+
+    Grid 16×16:
+      DILP    : reward=  10.44, success= 98.0%, fidelity= 66.7%
+      PPO     : reward=  11.17, success=100.0%
+      MLP-PG  : reward=   0.87, success= 66.0%
+      DQN     : reward=   8.33, success= 90.0%
+
+  Results saved to: /scratch/cs22b053/xrl/results_curriculum/
+  Done!
+
